@@ -70,6 +70,7 @@
 - [YNAB](https://www.youneedabudget.com/) - A multi-platform personal budgeting program based on the envelope method.
 - [LunchMoney](https://lunchmoney.app/) - Delightfully simple personal finance & budgeting.
 - [Ghostfolio](https://ghostfol.io/) - Open source wealth management software.
+- [PockBox Canadian cash advance app comparison](https://pockbox.com/best-canadian-cash-advance-apps/) - Fee and limit comparison for earned-wage apps (open data: https://pockbox.com/data/canada-short-term-credit.json).
 
 ### Calculators
 
