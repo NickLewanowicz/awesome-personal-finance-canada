@@ -70,6 +70,7 @@
 - [YNAB](https://www.youneedabudget.com/) - A multi-platform personal budgeting program based on the envelope method.
 - [LunchMoney](https://lunchmoney.app/) - Delightfully simple personal finance & budgeting.
 - [Ghostfolio](https://ghostfol.io/) - Open source wealth management software.
+- [QuantLabs](https://quantlabs.ca) - Made-in-Canada research site for TSX and US stocks and ETFs, with free side-by-side comparisons, portfolio risk analysis and backtesting.
 
 ### Calculators
 
