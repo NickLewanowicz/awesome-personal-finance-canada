@@ -77,6 +77,7 @@
 - [Mortgage Calculator](https://www.ratehub.ca/mortgage-payment-calculator) - Calculate mortgage payments, monthly expenses, total interest paid, etc.
 - [Interest Calculator](https://www.getsmarteraboutmoney.ca/calculators/compound-interest-calculator/) - Calculate the amount of interest for compounding investments.
 - [Retirement Calculator](https://www.wealthsimple.com/en-ca/tool/retirement-calculator/) - See an approximation of your retirement based on your current savings and expected future savings.
+- [Loan Payoff Time Calculator](https://z-ax.com/loancalc/loan-payoff-time-calculator/) - See how many months it takes to pay off a car loan, personal loan or line of credit at a given payment, and the payment needed to be debt free by a target date. Free, runs in the browser, no sign-up.
 
 ## Key Topics
 
